@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply bg-gray-50 text-gray-800 antialiased;
+    }
+}
+
+@layer components {
+    .card {
+        @apply bg-white rounded-lg shadow p-4;
+    }
+
+    .btn {
+        @apply bg-indigo-600 text-white px-4 py-2 rounded;
+    }
+
+    .btn:hover {
+        @apply bg-indigo-700;
+    }
+
+    .input {
+        @apply border border-gray-300 rounded px-3 py-2 w-full;
+    }
+
+    .input:focus {
+        @apply outline-none ring-2 ring-indigo-300;
+    }
+
+    .poster {
+        @apply w-40 h-60 object-cover rounded;
+    }
+}
